@@ -405,7 +405,7 @@ Final presentation set = **7 insights (I1–I7)**, defined in `01_EXECUTIVE_SUMM
 #### 4.7.2 What the statistics show
 
 - HHI **0.00198 / 0.00269** (ordering/beneficiary) — no single-institution dominance; Gini **0.8620 / 0.8815** — high skew *across the many*; top-1 1.54%/1.69%; top-10 8.95%/11.30%; top-50 ≈ 36–39%.
-- Pairs: **1,293,631** distinct (ordering BIC, beneficiary BIC); **93.3%** of rows occur in pairs repeating ≥ twice; mean ≈ 7.7 rows/pair, **median ≈ 7**.
+- Pairs: **1,293,631** distinct (ordering BIC, beneficiary BIC); **93.3%** of rows occur in pairs repeating ≥ twice; mean ≈ 7.7 rows/pair, **median 1** (670,464 pairs occur once; 623,167 repeat pairs carry 93.3% of rows).
 - Distinct accounts: 391,132 ordering / 2,590,877 beneficiary (6.6×) — counts recomputed and verified in v12, but their **interpretation** (N08) stays AWAITING VALIDATION (§6).
 - Key distinction: **node concentration** (low — HHI) vs **pair reuse** (high — 93.3%); a "dominant hub" claim confuses the two and would be wrong.
 
@@ -413,7 +413,7 @@ Final presentation set = **7 insights (I1–I7)**, defined in `01_EXECUTIVE_SUMM
 
 - **Observed:** fragmented institution landscape; persistent, reused relationships.
 - **Plausible:** correspondent relationships are contractual and stable — reuse is the designed behaviour of the system.
-- **Hypothesis (ours):** monitoring economics favour pair-level aggregation (1.29M pairs, median 7 rows) over node-level views (8k+ BICs); behaviour change in a pair is the natural anomaly unit.
+- **Hypothesis (ours):** monitoring economics favour pair-level aggregation (1.29M pairs; repeat pairs carry 93.3% of rows) over node-level views (8k+ BICs); behaviour change in a pair is the natural anomaly unit.
 
 #### 4.7.4 Real-world research (external — mechanism anchor)
 
@@ -432,7 +432,7 @@ Final presentation set = **7 insights (I1–I7)**, defined in `01_EXECUTIVE_SUMM
 #### 4.7.6 Recommendations
 
 - **Issue:** "93.3% repeat" could be misread as suspicious behaviour or hub dominance.
-- **Action:** always attach the definition (repeat = count ≥ 2; median ≈ 7 rows/pair — reuse is structural) and the HHI (no dominance).
+- **Action:** always attach the definition (repeat = count ≥ 2; mean ≈ 7.7 rows/pair, median 1 — reuse is structural) and the HHI (no dominance).
 - **Rationale:** both facts together are the correct, defensible story.
 - **Evidence:** `V_N07_pairs_recalc.csv`, `V_N07_bic_concentration_recalc.csv`.
 - **Limitation:** repetition partly structural; pair concentration by value (not just count) is a sensible next probe.
@@ -440,7 +440,7 @@ Final presentation set = **7 insights (I1–I7)**, defined in `01_EXECUTIVE_SUMM
 #### 4.7.7 Visualisation guidance
 
 - **Chart:** top-15/20 pairs barh + concentration grouped bars (top-1/5/10/50 shares, both sides).
-- **Axes/encoding:** pairs by row count (and optionally value); annotate 93.3%, median ≈ 7, HHI 0.0020/0.0027.
+- **Axes/encoding:** pairs by row count (and optionally value); annotate 93.3%, mean ≈ 7.7 rows/pair (median 1), HHI 0.0020/0.0027.
 - **Denominator:** 1,293,631 pairs; 8,392/8,266 BICs printed.
 - **Caveats:** repeat = count ≥ 2 (structural); no risk meaning from repetition alone; account asymmetry numbers belong to N08 (awaiting validation).
 - **Destination:** Slide S13 (+ S16 action c); dashboard feeds `D3_pairs_top20_count.csv` → `top_pairs` (barh), `D3_bic_concentration_summary.csv` → `bic_conc` (grouped bar).

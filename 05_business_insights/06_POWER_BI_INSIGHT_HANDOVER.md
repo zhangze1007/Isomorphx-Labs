@@ -79,7 +79,7 @@
 
 | Visual | Feed CSV → table | Form | Content / measures |
 |---|---|---|---|
-| Top pairs | `D3_pairs_top20_count.csv` → `top_pairs` | Barh | Top-20 pairs by row count; caption "93.3% of rows in repeat pairs (repeat = count ≥ 2; median ≈ 7) — reuse is the norm `VERIFIED`" |
+| Top pairs | `D3_pairs_top20_count.csv` → `top_pairs` | Barh | Top-20 pairs by row count; caption "93.3% of rows in repeat pairs (repeat = count ≥ 2; mean ≈ 7.7 rows/pair; median 1) — reuse is the norm `VERIFIED`" |
 | Concentration | `D3_bic_concentration_summary.csv` → `bic_conc` | Grouped bar | Top-1/5/10/50 shares both sides (1.54/1.69%; 8.95/11.30%; …); HHI 0.0020/0.0027 in subtitle — "no dominant hub" |
 | Gap/hop profile | `D1_gap_extra_profile.csv` → `gap_profile` | Combo bar + line | Bars = median duration 140/293/455.5/505.5 s (1–4 hops); line = labelled rate with CI whiskers; **hops 4–6 shown as "not estimable (n = 331)"** — never 0%; annotate hop-3 z = 3.53, p = 0.0004 |
 

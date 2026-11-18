@@ -176,6 +176,7 @@ Build in **D-order**, take content from **S-pages**. Never write an S-number on 
 
 ```
 06/dashboard/  UMDAC_Dashboard_v1.pbix  ·  UMDAC_Dashboard_v1.pdf  ·  screenshots/A_overview.png
+06/dashboard/charts/  A1–E3 PNGs · 00_contact_sheet.png · CHARTS_INDEX.md · build_charts.py
 06/deck/       UMDAC_Deck_v1.pptx       ·  UMDAC_Deck_v1.pdf       ·  charts/D09_tail.png
 ```
 
@@ -336,7 +337,7 @@ This is the complete insight layer. Everything on the dashboard and the deck sho
 
 **Statement.** There is no dominant node, but relationships repeat constantly — so monitor pairs, not nodes.
 
-**Numbers.** HHI **0.0020 / 0.0027** across 8,392 / 8,266 BICs; Gini 0.8620 / 0.8815; top-1 share 1.54% / 1.69%; top-10 8.95% / 11.30%. **1,293,631 distinct pairs**; **93.3%** of rows belong to pairs that repeat (count ≥ 2); median ≈ **7 rows per pair**.
+**Numbers.** HHI **0.0020 / 0.0027** across 8,392 / 8,266 BICs; Gini 0.8620 / 0.8815; top-1 share 1.54% / 1.69%; top-10 8.95% / 11.30%. **1,293,631 distinct pairs**; **93.3%** of rows belong to pairs that repeat (count ≥ 2); mean ≈ **7.7 rows per pair**, **median 1** — the typical pair occurs once, but repeat pairs carry almost all rows.
 
 **Why it matters.** Pair-level watchlists are the natural monitoring unit; a "de-risk the big node" response has no target here (SRC-10).
 
@@ -572,7 +573,7 @@ Why: the 19-page workbook is the current, official-length structure (10–20 all
 3. **Add the status chip placeholder** to every page header, and a source line to every footer (`file · chip`).
 4. **Fill in narrative order:** credibility (D01–D04) → feature groups (D05–D12) → synthesis (D13–D15) → limits (D16) → references (D17–D18) → close (D19).
 5. **Paste numbers, do not retype them.** Check the digits against §5 of this README after pasting.
-6. **Attach charts.** Prefer `03/charts/` (fig13–fig19) and Cheryl's dashboard exports. If you build a chart, follow the axis rules and label the synthetic dataset.
+6. **Attach charts.** Prefer `06/dashboard/charts/` (A1–E3, built from feeds), then `03/charts/` (fig13–fig19) and Cheryl's dashboard exports. If you build a chart, follow the axis rules and label the synthetic dataset.
 7. **Write speaker notes in the deck**, one paragraph per page: claim first, caveat last.
 8. **Pre-flight (§8.7), export PDF, commit** to `06/deck/`.
 

@@ -114,7 +114,7 @@
 ## S13 · Network Structure & Repeated Transaction Pairs — insight I4
 
 - **Keep:** top-15 pairs barh + concentration grouped bars.
-- **Exact numbers:** HHI 0.0020/0.0027 (8,392/8,266 BICs); Gini 0.8620/0.8815; top-1 1.54%/1.69%; top-10 8.95%/11.30%; 1,293,631 distinct pairs; **93.3%** of rows in pairs repeating ≥ twice; median ≈ 7 rows/pair.
+- **Exact numbers:** HHI 0.0020/0.0027 (8,392/8,266 BICs); Gini 0.8620/0.8815; top-1 1.54%/1.69%; top-10 8.95%/11.30%; 1,293,631 distinct pairs; **93.3%** of rows in pairs repeating ≥ twice; mean ≈ 7.7 rows/pair (median 1 — most pairs occur once).
 - **Wording (mandatory):** "**relationship reuse is the norm**" — no dominant-hub claim; "repeat = count ≥ 2, partly structural; repetition alone carries no risk meaning."
 - **Business line:** "monitor relationships (pairs), not nodes; de-risking-style node exits are the wrong first response" (footnote SRC-10: correspondent relationships are "essential in the global payment system"; de-risking "can result in… less transparency").
 - **Optional sub-point (as outlined):** account asymmetry 391,132 vs 2,590,877 — counts verified, interpretation pending; chip `DESCRIPTIVE — awaiting validation` or omit.
@@ -144,7 +144,7 @@
 - **Four actions, upgraded with insight IDs and evidence:**
   - (a) **Tail-focused value monitoring** (I1): ≥ $100M automatic flag; top-100 daily watchlist — highest yield, trivial volume (~3.2 rows/day).
   - (b) **Type-specific lenses** (I2+I3): large-amount alerts for FatFinger/CEO (5.6×, CI above baseline); for Romance, value filters are blind and frequency screening is untested — relationship-behaviour view instead.
-  - (c) **Pair-level watchlists** (I4): built on repeat relationships (93.3% of rows; median ≈ 7).
+  - (c) **Pair-level watchlists** (I4): built on repeat relationships (93.3% of rows; mean ≈ 7.7 rows/pair).
   - (d) **Data-governance guardrails** (I7): no Excel round-trips; `keep_default_na=False`; medians/log axes; status chips.
 - **Caveat line (mandatory):** "all associational — no causal claims; Romance frequency screening is a hypothesis the current account-level evidence does not support."
 - **Chip:** mixture per card; keep chips on every number.
