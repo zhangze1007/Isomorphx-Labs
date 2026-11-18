@@ -1,0 +1,580 @@
+
+===== PAGE 1 =====
+RECONSTRUCTING
+THE RULES
+ 
+BEHIND 10 MILLION
+CROSS BORDER
+PAYMENT
+PRESENTED BY TEAM Σ ISOMORPH X
+===== PAGE 2 =====
+PAGE 2
+A DATASET OF 10
+MILLION SYNTHETIC
+PAYMENTS
+(PROBLEM)
+CREATING DAILY CONTENT IS TIME-CONSUMING.
+HIRING FULL AGENCIES IS TOO EXPENSIVE.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Pellentesque egestas finibus dui, in sollicitudin enim curs.
+Duis ullamcorper, eros vitae porta tristique, metus quam
+fringilla erat, id sollicitudin leo eros eget eros.
+DON’T KNOW WHAT TO POST, WHEN, OR HOW TO
+Aliquam mauris nibh, efficitur eget venenatis at, mattis et
+est. Integer quis sollicitudin justo, sit amet consequat.
+===== PAGE 3 =====
+PAGE 3
+A 10-MILLION-ROW SYNTHETIC
+POPULATION WAS ANALYSED THROUGH
+A REPRODUCIBLE PIPELINE
+DATASET PROFILE ANALYTICAL PIPELINE
+Report effect sizes, denominators and uncertainty, not p-values alone.
+Payment records
+10 M
+Data fields
+21
+Calendar days
+93
+METHOD PRINCIPLE
+01 Data integrity checks
+02 Feature profiling
+03 Relationship analysis
+04 Hypothesis development
+05 Rule reconstruction
+06 Independent validation
+07 Economic interpretation
+===== PAGE 4 =====
+PAGE 4
+THE STRONGEST CLAIMS ARE REPRODUCIBLE,
+AND CAVEATS ARE DISCLOSED
+Reproducibility
+5
+Independent readers
+Visible-path FX
+12,045,967 = 12,045,967
+Validation status
+59/62
+Checks passed
+KEY RULE CLOSURE
+Hidden-path structure
+767,204 gapped rows
+NR home-currency tie: AUD vs EUR
+The tie-break convention changes the exception count.
+IMPORTANT CAVEAT
+===== PAGE 5 =====
+PAGE 5
+DATA
+VALIDATION
+PAYMENT
+STRUCTURE
+Transaction type describes
+how a payment is organised
+or processed.
+01
+02
+ANOMALY
+CLASSIFICATION
+Anomaly labels describe
+unusual transaction
+characteristics.
+03
+ANOMALY
+CLASSIFICATION
+Transaction type alone is not
+a reliable shortcut for
+identifying anomalous
+payments.
+DO NOT CONFUSE HOW A
+PAYMENT IS PROCESSED
+WITH WHETHER IT IS
+ANOMALOUS.
+KEY TAKEAWAY
+===== PAGE 6 =====
+PAGE 6
+VISIBLE AND HIDDEN ROUTE SEGMENTS REVEAL A
+MEASURABLE PAYMENT PATH
+HOW A PAYMENT ROUTE IS REPRESENTED
+VISIBLE PATH
+Banks explicitly represented in the
+route data.
+Recorded
+HIDDEN PATH
+Inferred
+Ordering bank Intermediary Beneficiary bank
+Additional route hops indicated by
+ellipsis markers.
+767,204
+Gapped rows
+Rows where hidden-path structure
+is indicated by ellipsis markers.
+A RECORDED ROUTE MAY NOT SHOW EVERY INTERMEDIARY BANK INVOLVED IN A PAYMENT.
+KEY TAKEAWAY
+===== PAGE 7 =====
+CURRENCY TRANSITION
+RULE CHECK
+PAGE 7
+CURRENCY CONVERSION
+FOLLOWS AN EXPLAINABLE
+RULE ON CONTINUOUS
+PAYMENT PATHS
+HOW A PAYMENT ROUTE IS
+REPRESENTED
+Identify the currency path
+Examine where currency conversion
+occurs
+Compare the observed pattern with the
+reconstructed rule
+CURRENCY CONVERSION IS NOT RANDOM,
+ITS RELATIONSHIP WITH THE PAYMENT ROUTE CAN BE TESTED
+AGAINST AN EXPLAINABLE RULE. KEY TAKEAWAY
+PAYMENT ROUTE
+CONTINUOUS PATH RULE
+RECONSTRUCTIONTraceable
+The route provides a
+continuous basis for
+examining currency
+conversion.
+Explainable
+The route provides a
+continuous basis for
+examining currency
+conversion.
+===== PAGE 8 =====
+PAGE 8
+PAYMENT DURATION RISES
+WITH ROUTE COMPLEXITY: 
+AN ASSOCIATION, NOT
+PROOF OF CAUSATION
+ROUTE COMPLEXITY VS
+PROCESSING DURATION
+ROUTE COMPLEXITY IS ASSOCIATED WITH PROCESSING
+DURATION, BUT CAUSATION IS NOT ESTABLISHED.
+KEY TAKEAWAY
+ROUTE COMPLEXITY
+PROCESSING DURATION
+More hops
+More intermediary steps
+along a payment route.
+Longer observed time
+The route provides a
+continuous basis for
+examining currency
+conversion.
+IMPORTANT
+CAVEAT
+Hops 4–6 were not
+estimable.
+===== PAGE 9 =====
+PAGE 9
+A TINY EXTREME-VALUE
+TAIL CONTAINS A
+DISPROPORTIONATE SHARE
+OF LABELLED ANOMALIES
+AND PAYMENT VALUE
+THE DISTRIBUTION
+EXTREME-VALUE TRANSACTIONS DESERVE FOCUSED
+MONITORING BECAUSE THEIR SHARE OF ANOMALIES AND
+PAYMENT VALUE IS DISPROPORTIONATE TO THEIR POPULATION
+SIZE.
+KEY TAKEAWAY
+MAIN POPULATION EXTREME-VALUE TAIL
+Most records
+Transactions outside the
+extreme-value tail.
+Small fraction
+Disproportionate share of
+labelled anomalies and
+payment value.
+===== PAGE 10 =====
+PAGE 10
+ANOMALY LABELS HAVE
+DISTINCT AMOUNT
+PROFILES, BUT
+TRANSACTION TYPE IS NOT
+A USEFUL SHORTCUT
+AMOUNT DISTRIBUTION BY
+ANOMALY LABEL
+ASSESS ANOMALY BEHAVIOUR THROUGH AMOUNT PATTERNS
+AND OTHER FEATURES, RATHER THAN RELYING ON
+TRANSACTION TYPE ALONE.
+KEY TAKEAWAY
+AMOUNT PROFILES
+TRANSACTION TYPE
+Distinct patterns
+Different anomaly labels
+have different transaction
+amount profiles.
+Not a shortcut
+Transaction type alone
+does not reliably identify
+anomaly labels.
+IMPORTANT
+INTERPRETATION
+Different amount profiles
+do not mean transaction
+amount alone can identify
+an anomaly.
+===== PAGE 11 =====
+PAGE 11
+CALENDAR PATTERNS
+DESCRIBE OPERATIONAL
+VOLUME, NOT ELEVATED
+WEEKEND RISK
+TRANSACTION VOLUME
+OVER TIME
+CALENDAR PATTERNS HELP DESCRIBE WHEN PAYMENTS
+OCCUR, BUT WEEKEND ACTIVITY SHOULD NOT BE TREATED AS
+AN INDEPENDENT RISK SIGNAL BASED ON THIS FINDING.
+KEY TAKEAWAY
+OPERATIONAL VOLUME
+WEEKEND RISK
+Calendar patterns
+Transaction activity varies
+across days and times.
+No significant uplift
+The observed weekend
+difference was not
+statistically significant.
+IMPORTANT
+INTERPRETATION
+Higher or lower transaction
+volume does not
+automatically indicate
+higher anomaly risk.
+===== PAGE 12 =====
+PAGE 12
+THE PAYMENT NETWORK IS
+A WEB OF REUSED PAIRS,
+NOT A DOMINANT-HUB
+STRUCTURE
+BANK-TO-BANK
+RELATIONSHIP NETWORK
+THE PAYMENT NETWORK IS CHARACTERISED BY REUSED BANK
+RELATIONSHIPS RATHER THAN ONE DOMINANT HUB.
+KEY TAKEAWAY
+REUSED BANK PAIRS
+NETWORK STRUCTURE
+Repeated relationships
+Banks repeatedly interact
+through the same
+ordering-beneficiary pairs.
+No dominant hub
+The observed structure is
+not dominated by a single
+central bank.
+IMPORTANT
+INTERPRETATION
+Repeated bank
+relationships are normal in
+this dataset; repetition
+alone does not indicate
+suspicious activity.
+===== PAGE 13 =====
+I1
+ROUTING
+Transaction activity
+varies across days and
+times.
+I4
+EXTREME VALUES
+Anomaly concentration
+COMBINED
+MONITORING LOGIC
+Routing + Amount +
+Timing + Relationships
+I2
+CURRENCY
+Conversion rules
+I3
+DURATION
+Route complexity
+I5
+AMOUNT
+Anomaly profiles
+I7
+NETWORK
+Reused relationships
+I6
+CALENDAR
+Operational patterns
+PAGE 13
+SEVEN INSIGHTS COMBINE INTO ONE COHERENT
+MONITORING LOGIC
+SEVEN VALIDATED INSIGHT AREAS
+NO SINGLE FEATURE TELLS THE WHOLE STORY. STRONGER MONITORING COMES FROM COMBINING MULTIPLE
+VALIDATED SIGNALS.
+KEY TAKEAWAY
+===== PAGE 14 =====
+PAGE 14
+A TWO-LANE MONITORING MODEL BALANCES
+EXTREME-VALUE REVIEW WITH BEHAVIOURAL
+CONTEXT
+LANE 01
+EXTREME-VALUE
+REVIEW
+Identify unusually large payments
+Review concentration of anomaly
+labels
+Prioritise extreme-value
+transactions
+INTEGRATED
+MONITORING
+Prioritise review
+using multiple
+signals
+Amount-focused
+LANE 02
+BEHAVIOURAL
+CONTEXT
+Examine payment routes
+Assess currency and duration
+patterns
+Consider amount, timing and bank
+relationships
+Pattern-focused
+EXTREME VALUES HELP PRIORITISE ATTENTION, WHILE BEHAVIOURAL CONTEXT HELPS INTERPRET PAYMENT
+PATTERNS.
+KEY TAKEAWAY
+===== PAGE 15 =====
+PAGE 15
+TRANSLATE EVIDENCE INTO PRACTICAL CONTROLS
+WITHOUT OVERSTATING WHAT THE DATA PROVES
+01
+PRIORITISE
+Focus attention on unusually
+large payments and
+concentrated anomaly
+patterns.
+Extreme-value review
+DATA-DRIVEN MONITORING SHOULD GUIDE ATTENTION AND INVESTIGATION, NOT REPLACE HUMAN JUDGEMENT.
+KEY TAKEAWAY
+02
+INTERPRET
+03
+VALIDATE
+Behavioural context Human review
+Consider routing, currency,
+duration, amount and
+relationship patterns together.
+Treat detected patterns as
+signals for investigation, not
+proof of suspicious activity.
+===== PAGE 16 =====
+PAGE 16
+WHAT THE DATASET CAN AND CANNOT ESTABLISH
+CAN ESTABLISH
+Patterns within the synthetic
+dataset
+Associations between payment
+features
+Reproducible statistical relationships
+Evidence-based rule reconstruction
+What our analysis shows
+STRONG CONCLUSIONS REQUIRE CLEAR BOUNDARIES ON WHAT THE EVIDENCE SUPPORTS.
+KEY TAKEAWAY
+CANNOT ESTABLISH
+Actual behaviour of the real SWIFT
+network
+Causation between payment
+features
+Real-world fraud detection
+performance
+Whether reconstructed rules
+generalise to real payments
+What remains unproven
+THE DATASET IS SYNTHETIC, AND SOME FINDINGS HAVE
+METHODOLOGICAL OR VALIDATION LIMITATIONS.
+⚠  IMPORTANT CAVEATS
+===== PAGE 17 =====
+PAGE 17
+ANOMALY LABELS HAVE
+DISTINCT AMOUNT
+PROFILES, BUT
+TRANSACTION TYPE IS NOT
+A USEFUL SHORTCUT
+AMOUNT DISTRIBUTION BY
+ANOMALY LABEL
+CONTINUOUS PATH RULE
+RECONSTRUCTIONTraceable
+The route provides a
+continuous basis for
+examining currency
+conversion.
+Explainable
+The route provides a
+continuous basis for
+examining currency
+conversion.
+ROUTE COMPLEXITY IS ASSOCIATED WITH PROCESSING
+DURATION, BUT CAUSATION IS NOT ESTABLISHED.
+KEY TAKEAWAY
+===== PAGE 18 =====
+PAGE 18
+PAYMENT DURATION RISES WITH ROUTE
+COMPLEXITY: 
+AN ASSOCIATION, NOT PROOF OF CAUSATION
+ROUTE COMPLEXITY VS PROCESSING DURATION
+Banks explicitly represented in the
+route data.
+ROUTE COMPLEXITY
+PROCESSING DURATION
+More hops
+Longer observed time
+Additional route hops indicated by
+ellipsis markers.
+Rows where hidden-path structure
+is indicated by ellipsis markers.
+ROUTE COMPLEXITY IS ASSOCIATED WITH PROCESSING DURATION, BUT CAUSATION IS NOT ESTABLISHED.
+KEY TAKEAWAY
+===== PAGE 19 =====
+PAGE 19
+WHAT ARE WE TRYING
+TO UNDERSTAND
+CREATING DAILY CONTENT IS TIME-CONSUMING.
+HIRING FULL AGENCIES IS TOO EXPENSIVE.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Pellentesque egestas finibus dui, in sollicitudin enim curs.
+Duis ullamcorper, eros vitae porta tristique, metus quam
+fringilla erat, id sollicitudin leo eros eget eros.
+DON’T KNOW WHAT TO POST, WHEN, OR HOW TO
+Aliquam mauris nibh, efficitur eget venenatis at, mattis et
+est. Integer quis sollicitudin justo, sit amet consequat.
+Introduction
+===== PAGE 20 =====
+PAGE 20
+METHODOLOGY
+Rimberio is a micro-agency that helps small brands
+show up every day online—with custom-designed,
+strategy-backed social content built using an auto-
+scheduling tools.
+DAILY/WEEKLY
+CONTENT
+CALENDARS
+01 02
+BRANDED
+TEMPLATES AND
+VISUAL
+CONSISTENCY
+AUTOMATED
+PUBLISHING TO
+ALL PLATFORM
+Lorem ipsum dolor sit amet,
+consectetur adipiscing elit.
+Pellentesque egestas
+finibus dui, in sollicitudin
+enim curs.
+Aliquam mauris nibh,
+efficitur eget venenatis at,
+mattis et est. Integer quis
+sollicitudin justo, sit amet
+consequat lectus.
+Duis ullamcorper, eros vitae
+porta tristique, metus quam
+fringilla erat, id sollicitudin
+leo eros eget eros.
+03
+FROM RAW DATA
+TO BUSINESS
+RULE
+===== PAGE 21 =====
+PAGE 21
+MARKET
+OPPORTUNITY
+$9B
+$1.2B
+$60M
+TAM
+SAM
+SOM
+Global social media
+services market
+Southeast Asia SME digital
+marketing spend
+Any City & Any City small
+business content budgets
+Any Country has 65M+ SMEs, most of whom are
+underserved by traditional agencies.
+
+===== PAGE 22 =====
+PAGE 22
+DATA
+VALIDATION
+$159 $289 $479/mo /mo /mo
+STARTER GROWTH PRO
+12 custom-designed posts/month
+2 templates personalized to your
+brand
+1 revision round per post
+Scheduled posting (2 platform)
+Basic performance report
+20 custom-designed posts/month
+4 branded templates (Master files
++ editable access)
+Up to 2 revisions per post
+Scheduled posting (3 platform)
+Caption copywriting included
+Monthly performance analytics
+report
+30 custom-designed posts/month
+6+ branded templates (Master files
++ editable access)
+Up to 3 short-form videos
+Unlimited revisions
+Scheduled posting (All platform)
+Caption copywriting included
+Priority support & content calendar
+Strategy call (1x/month)
+Performance analytics + insights
+GET STARTED
+WITH A STRONG,
+CONSISTENT
+ONLINE
+PRESENCE.
+PRESENTED BY
+AVERY DAVIS
+===== PAGE 23 =====
+PAGE 23
+CONCLUSION
+===== PAGE 24 =====
+PAGE 24
+FUNDING
+ASK 8 KEY FINDINGS
+to:
+HIRE 3 FULL-TIME
+CONTENT STAFF
+BOOST MARKETING REACH
+WITH PAID CAMPAIGNS
+BUILD INTERNAL
+PLATFORM
+DEVELOP NICHE LANDING
+PAGES FOR VERTICALS
+===== PAGE 25 =====
+PAGE 25
+BUSINESS
+IMPLICATION
+HYPERFAST
+CONTENT
+TURNAROUND
+(24–72 HOURS)
+FIXED-RATE,
+PLUG-AND-PLAY
+SERVICE TIERS
+INDUSTRY-
+SPECIFIC BRAND
+VOICE + VISUALS
+We’re the “design-first,
+daily content” team for
+small brands.
+
+===== PAGE 26 =====
+THANK YOU SO
+MUCH
+Rimberio wants to be the go-to content partner for every small brand in Any City. We
+believe visibility shouldn’t be reserved for big budgets.
+PRESENTED BY
+AVERY DAVIS
+PAGE 26
+===== PAGE 27 =====
+PAGE 27
+===== PAGE 28 =====
+PAGE 28
