@@ -24,6 +24,6 @@ If the PBIX is larger than 25 MB: do not commit it. Put it on the shared drive, 
 - [ ] Zero banned phrases (`high-frequency`, `independent of transaction type`, `driver`,
       `weekend risk`, `dominant hub`).
 - [ ] Synthetic-data footer + MANIFEST hash on every page.
-- [ ] Pages A / D / E match slides S04 / S11 / S15.
+- [ ] Pages A / D / E match deck pages D04 / D09 / D08 + D12.
 
 Then open a PR with the screenshots attached and ask Zhang Ze to check the numbers.

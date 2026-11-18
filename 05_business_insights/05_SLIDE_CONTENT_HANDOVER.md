@@ -1,7 +1,14 @@
 # Slide Content Handover — UMDAC Datathon 2026 (for Yee Syuen)
 
 **Built:** 2026-11-17 · **Author:** Business Analyst · **Companion:** `01/02/03/04/06` in this folder
-**Structural rule:** this handover **mirrors the existing 17-slide Preliminary Outline** (`UMDAC_Datathon2026_Validation_and_Slide_Outline\UMDAC_Datathon2026_Preliminary_Slide_Outline.md`, S01–S17 + B1–B5). It does **not** introduce a competing structure — it supplies the content, wording and evidence to populate that outline. If the official rubric forces re-mapping, move content, don't rewrite it.
+
+> ⚠️ **Numbering note (2026-11-18).** This handover uses the **S01–S17 content-library numbering** from the old 17-page Preliminary Outline. It is **not** the current deck order. The authoritative deck structure is the **19-page workbook** (`04_validation_and_outline/UMDAC_Datathon2026_19_Slide_Content_Workbook.docx`, pages **D01–D19**).
+>
+> **Build the deck in D-order; take content from these S-pages.** Full page-by-page mapping: `04_validation_and_outline/SLIDE_MAP_19_to_17.md`. Never put an S-number on a slide or in a deck comment.
+>
+> Everything below remains valid as **content**: wording, numbers, caveats, evidence files, speaker material. Only the numbering is superseded.
+
+**Original structural rule (historical):** this handover mirrored the 17-slide Preliminary Outline (S01–S17 + B1–B5) and supplied the content, wording and evidence to populate it. The 17-page outline is now demoted to a content library; see the note above.
 
 ---
 

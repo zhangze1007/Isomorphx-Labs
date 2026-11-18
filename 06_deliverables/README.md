@@ -5,7 +5,7 @@ This is where the two build artifacts live. Nothing here is source material — 
 | Folder | Owner | Put here |
 |---|---|---|
 | `dashboard/` | Cheryl | `UMDAC_Dashboard_v1.pbix` (or a link + PDF if over 25 MB), exported PDF, screenshots |
-| `deck/` | Yee Syuen | `UMDAC_Deck_v1.pptx`, exported PDF, chart exports used on slides |
+| `deck/` | Zhang Ze + Yee Syuen (joint; per-page leads) | `UMDAC_Deck_v1.pptx`, exported PDF, chart exports used on slides |
 
 ## Rules
 
@@ -23,5 +23,5 @@ dashboard/UMDAC_Dashboard_v1.pdf
 dashboard/screenshots/A_overview.png
 deck/UMDAC_Deck_v1.pptx
 deck/UMDAC_Deck_v1.pdf
-deck/charts/S11_top100.png
+deck/charts/D09_tail.png
 ```

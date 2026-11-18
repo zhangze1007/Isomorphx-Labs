@@ -17,7 +17,7 @@ It converts the team's validated finding set into **business insight material**:
 | `02_FINDING_BY_FINDING_ASSESSMENT.md` | N01–N07 in the **4.x.1–4.x.7 framework** (summary, statistics, business behaviour, real-world research, implications, recommendations, visualisation); F01–F09 business review; N08–N10 AWAITING VALIDATION |
 | `03_REAL_WORLD_RESEARCH.md` | Verified source register **SRC-01…SRC-11** (APA details, exact quotes, verification method, finding mapping) + 5 unverified candidates (never cited) |
 | `04_BUSINESS_INSIGHT_MATRIX.xlsx` | 7 sheets: EXECUTIVE_SUMMARY · FINDING_ASSESSMENT · BUSINESS_IMPLICATIONS · RECOMMENDATIONS · VISUALISATION_PLAN · SOURCE_REGISTER · PRIORITISATION (6-criterion scores) |
-| `05_SLIDE_CONTENT_HANDOVER.md` | Slide-by-slide content for Yee Syuen — **mirrors S01–S17 + B1–B5** of the existing Preliminary Slide Outline (no competing structure) |
+| `05_SLIDE_CONTENT_HANDOVER.md` | Slide **content library** for Yee Syuen — S01–S17 + B1–B5 notes, wording and evidence. **Not the deck order:** build pages D01–D19 from the 19-page workbook; mapping in `04_validation_and_outline/SLIDE_MAP_19_to_17.md` |
 | `06_POWER_BI_INSIGHT_HANDOVER.md` | 5 dashboard sections for Cheryl — aligned to the 12 PBI_FEED CSVs (file → table → visual fixed) |
 | `README.md` | This file |
 
@@ -34,7 +34,7 @@ It converts the team's validated finding set into **business insight material**:
 - **AUDIT-VERIFIED** — F-series (inside Audit Package QC)
 - **VERIFIED** — N02, N04, N06, N07 (v12)
 - **PARTIALLY VERIFIED** — N01, N03, N05 (metrics exact; corrected wording mandatory)
-- **AWAITING VALIDATION** — N08–N10 (N08 counts verified, interpretation not; N09/N10 not re-checked) — "preliminary" chip only
+- **AWAITING VALIDATION** — N08–N10 as recorded in v12. The 2026-11-18 R rerun is **reported but not yet committed** (`REPORTED — artifact pending`); see root README §6.3. This package still treats them as not citable.
 
 ## 5. Standing rules honoured in this package
 
@@ -51,6 +51,6 @@ Final presentation set = **7 insights (I1–I7)**; the 8th candidate (N06) was k
 
 ## 7. Suggested next steps
 
-1. **Yee Syuen:** populate S01–S17 from `05` (pre-flight checklist at the end of that file); then the v13 validation pass for N08–N10 (same protocol) and the pair-level romance frequency probe (N03 hypothesis).
+1. **Yee Syuen:** build deck pages **D01–D19** from the 19-page workbook, taking content from `05` via `04_validation_and_outline/SLIDE_MAP_19_to_17.md` (pre-flight checklist at the end of that file); then the v13 validation pass for N08–N10 (same protocol) and the pair-level romance frequency probe (N03 hypothesis).
 2. **Cheryl:** build the 5 dashboard sections from `06` (QA checklist at the end of that file).
 4. Second validator re-runs `build/v12_validate.py` on a fresh environment (scripts deterministic given seeds).
