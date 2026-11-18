@@ -142,14 +142,25 @@ def add_badge(slide, text, x, y, w, h=0.32, color=BLUE, fill=PALE2, size=8.5):
 
 
 def header(slide, label, title, subtitle=None, title_size=30, width=11.8,
-           dark=False, subtitle_size=12.5):
+           dark=False, subtitle_size=12.5, compact=False):
+    """compact=True frees ~0.45 in at the bottom for RULE / REAL-WORLD lines."""
+    ty, th = (0.66, 1.00) if compact else (0.70, 1.15)
+    sy, sh = (1.72, 0.46) if compact else (1.94, 0.55)
     add_text(slide, label, 0.75, 0.40, 9.0, 0.26, 9.0, bold=True,
              color=PALE if dark else BLUE)
-    add_text(slide, title, 0.75, 0.70, width, 1.15, title_size, bold=True,
+    add_text(slide, title, 0.75, ty, width, th, title_size, bold=True,
              color=WHITE if dark else BLUE, line_spacing=0.94)
     if subtitle:
-        add_text(slide, subtitle, 0.75, 1.94, width, 0.55, subtitle_size,
+        add_text(slide, subtitle, 0.75, sy, width, sh, subtitle_size,
                  color=PALE if dark else MUTED, line_spacing=1.08)
+
+
+def rule_and_reality(slide, rule, reality, y=6.27):
+    """Restate the reconstructed rule and anchor it in real-world behaviour."""
+    add_text(slide, "RULE · " + rule, 0.75, y, 11.83, 0.24, 8.8,
+             bold=True, color=BLUE)
+    add_text(slide, "REAL-WORLD · " + reality, 0.75, y + 0.26, 11.83, 0.24, 8.0,
+             color=MUTED)
 
 
 def footer(slide, page, source, chip, dark=False):
@@ -320,8 +331,11 @@ s = new_slide()
 header(s, "D05 · FEATURE GROUP 1",
        "Transaction type describes structure — not anomaly risk",
        "Cramér's V = 0.0032 for labels × type: a practically negligible association. Type × participant count gives V = 0.7071.",
-       title_size=28)
-add_picture_fit(s, CH / "C1_type_labelled_rate.png", 0.75, 2.42, 11.83, 4.30)
+       title_size=28, compact=True)
+add_picture_fit(s, CH / "C1_type_labelled_rate.png", 0.75, 2.22, 11.83, 4.02)
+rule_and_reality(s,
+                 "Do not filter or enrich on transaction type — labelled yield is ~0.07% in every type.",
+                 "Type is an operational correspondent-structure descriptor, not a risk propensity (FATF SRC-10).")
 footer(s, "D05", "D1_type_anomaly_contingency.csv; D1_type_participants_contingency.csv; V_N01_effect_summary.csv",
        "PARTIALLY VERIFIED — corrected wording (N01)")
 notes(s, "The labelled rate is 0.0695% for Direct, 0.0756% for Indirect and 0.0353% for Covered; the overall rate is 0.070%. "
@@ -334,8 +348,8 @@ notes(s, "The labelled rate is 0.0695% for Direct, 0.0756% for Indirect and 0.03
 s = new_slide()
 header(s, "D06 · FEATURE GROUP 2",
        "Visible and hidden route segments reveal a measurable path",
-       "A recorded route may not show every intermediary bank involved in a payment.", title_size=28)
-add_text(s, "VISIBLE PATH — recorded", 0.75, 2.38, 5.0, 0.25, 9.0, bold=True, color=BLUE)
+       "A recorded route may not show every intermediary bank involved in a payment.", title_size=28, compact=True)
+add_text(s, "VISIBLE PATH — recorded", 0.75, 2.30, 5.0, 0.25, 9.0, bold=True, color=BLUE)
 boxes = [
     ("Ordering bank", "explicit BIC"),
     ("Intermediary", "explicit BIC"),
@@ -343,26 +357,26 @@ boxes = [
 ]
 for i, (t, sub) in enumerate(boxes):
     x = 0.75 + i * 4.02
-    card(s, x, 2.70, 3.35, 0.90, fill=PALE, line=None, radius=0.10)
-    add_text(s, t, x + 0.18, 2.84, 3.0, 0.28, 11.0, bold=True, color=INK)
-    add_text(s, sub, x + 0.18, 3.13, 3.0, 0.22, 8.2, color=MUTED)
+    card(s, x, 2.58, 3.35, 0.86, fill=PALE, line=None, radius=0.10)
+    add_text(s, t, x + 0.18, 2.70, 3.0, 0.28, 11.0, bold=True, color=INK)
+    add_text(s, sub, x + 0.18, 2.96, 3.0, 0.22, 8.2, color=MUTED)
     if i < 2:
-        add_rect(s, x + 3.45, 3.00, 0.45, 0.28, fill=BLUE, line=None, shape=MSO_SHAPE.RIGHT_ARROW)
+        add_rect(s, x + 3.45, 2.86, 0.45, 0.28, fill=BLUE, line=None, shape=MSO_SHAPE.RIGHT_ARROW)
 
-add_text(s, "HIDDEN PATH — inferred", 0.75, 3.92, 5.0, 0.25, 9.0, bold=True, color=CORAL)
+add_text(s, "HIDDEN PATH — inferred", 0.75, 3.66, 5.0, 0.25, 9.0, bold=True, color=CORAL)
 for i, (t, sub) in enumerate(boxes):
     x = 0.75 + i * 4.02
     if i == 1:
-        card(s, x, 4.24, 3.35, 0.90, fill=WHITE, line=CORAL, radius=0.10)
-        add_text(s, "…", x + 0.18, 4.34, 0.8, 0.38, 18, bold=True, color=CORAL)
-        add_text(s, "unrecorded hops", x + 0.65, 4.42, 2.5, 0.24, 9.0, color=CORAL)
-        add_text(s, "implied by ellipsis markers", x + 0.65, 4.68, 2.5, 0.22, 7.6, color=MUTED)
+        card(s, x, 3.98, 3.35, 0.86, fill=WHITE, line=CORAL, radius=0.10)
+        add_text(s, "…", x + 0.18, 4.06, 0.8, 0.38, 18, bold=True, color=CORAL)
+        add_text(s, "unrecorded hops", x + 0.65, 4.14, 2.5, 0.24, 9.0, color=CORAL)
+        add_text(s, "implied by ellipsis markers", x + 0.65, 4.38, 2.5, 0.22, 7.6, color=MUTED)
     else:
-        card(s, x, 4.24, 3.35, 0.90, fill=PALE, line=None, radius=0.10)
-        add_text(s, t, x + 0.18, 4.38, 3.0, 0.28, 11.0, bold=True, color=INK)
-        add_text(s, sub, x + 0.18, 4.67, 3.0, 0.22, 8.2, color=MUTED)
+        card(s, x, 3.98, 3.35, 0.86, fill=PALE, line=None, radius=0.10)
+        add_text(s, t, x + 0.18, 4.10, 3.0, 0.28, 11.0, bold=True, color=INK)
+        add_text(s, sub, x + 0.18, 4.38, 3.0, 0.22, 8.2, color=MUTED)
     if i < 2:
-        arrow = add_rect(s, x + 3.45, 4.54, 0.45, 0.28, fill=PALE2, line=CORAL,
+        arrow = add_rect(s, x + 3.45, 4.26, 0.45, 0.28, fill=PALE2, line=CORAL,
                          shape=MSO_SHAPE.RIGHT_ARROW)
         arrow.line.dash_style = MSO_LINE_DASH_STYLE.DASH
 
@@ -371,10 +385,13 @@ stats = [("767,204", "gapped rows", "7.7% of all rows carry hidden-path structur
          ("0", "hidden-hop identity exceptions", "the rule closes on the gapped population")]
 for i, (big, label, sub) in enumerate(stats):
     x = 0.75 + i * 4.02
-    card(s, x, 5.55, 3.75, 1.02, fill=WHITE, line=LINE, radius=0.08)
-    add_text(s, big, x + 0.18, 5.66, 1.35, 0.34, 18, bold=True, color=BLUE)
-    add_text(s, label, x + 0.18, 6.02, 3.2, 0.22, 8.8, bold=True, color=INK)
-    add_text(s, sub, x + 1.55, 5.70, 2.05, 0.72, 7.4, color=MUTED, line_spacing=1.10)
+    card(s, x, 5.10, 3.75, 0.98, fill=WHITE, line=LINE, radius=0.08)
+    add_text(s, big, x + 0.18, 5.20, 1.35, 0.34, 18, bold=True, color=BLUE)
+    add_text(s, label, x + 0.18, 5.54, 3.2, 0.22, 8.8, bold=True, color=INK)
+    add_text(s, sub, x + 1.55, 5.24, 2.05, 0.72, 7.4, color=MUTED, line_spacing=1.10)
+rule_and_reality(s,
+                 "Count hidden hops from ellipsis markers; the identity closes on 767,204 gapped rows.",
+                 "Correspondent chains hide intermediaries — full-path transparency and recall depend on knowing them (SWIFT GPI SRC-11; FATF SRC-10).")
 footer(s, "D06", "R4_dots_vs_extra_gapped.csv; R19_endpoint_mismatch_counts.csv; audit F02/F06", "AUDIT-VERIFIED (F02, F06)")
 notes(s, "Visible segments are explicit BIC records. Hidden segments are implied by ellipsis markers: 767,204 rows, 7.7% of the data. "
          "The hidden-hop identity closes with zero exceptions. Endpoint mismatch is 4.99%, and 95.17% of those mismatches are country-different. "
@@ -387,7 +404,7 @@ s = new_slide()
 header(s, "D07 · FEATURE GROUP 3",
        "Currency conversion follows an explainable rule on continuous paths",
        "The reconstructed rule closes with zero exceptions; the tie-break convention is disclosed.",
-       title_size=28)
+       title_size=28, compact=True)
 steps = [
     ("01", "PAYMENT ROUTE", "Start from a continuous path — no hidden hops."),
     ("02", "CURRENCY PATH", "Identify where the currency changes along the route."),
@@ -396,23 +413,27 @@ steps = [
 ]
 for i, (num, title, body) in enumerate(steps):
     x = 0.75 + i * 3.05
-    card(s, x, 2.45, 2.78, 1.85, fill=PALE, line=None, radius=0.08)
-    add_text(s, num, x + 0.18, 2.60, 0.5, 0.25, 9.0, bold=True, color=CORAL)
-    add_text(s, title, x + 0.18, 2.90, 2.45, 0.28, 9.4, bold=True, color=BLUE)
-    add_text(s, body, x + 0.18, 3.28, 2.40, 0.82, 9.4, color=INK, line_spacing=1.12)
+    card(s, x, 2.28, 2.78, 1.65, fill=PALE, line=None, radius=0.08)
+    add_text(s, num, x + 0.18, 2.40, 0.5, 0.25, 9.0, bold=True, color=CORAL)
+    add_text(s, title, x + 0.18, 2.68, 2.45, 0.28, 9.4, bold=True, color=BLUE)
+    add_text(s, body, x + 0.18, 3.02, 2.40, 0.82, 9.4, color=INK, line_spacing=1.12)
     if i < 3:
-        add_rect(s, x + 2.84, 3.18, 0.18, 0.24, fill=BLUE, line=None, shape=MSO_SHAPE.RIGHT_ARROW)
+        add_rect(s, x + 2.84, 2.94, 0.18, 0.24, fill=BLUE, line=None, shape=MSO_SHAPE.RIGHT_ARROW)
 
-add_rect(s, 0.75, 4.62, 11.83, 1.22, fill=BLUE, line=None, radius=0.10)
-add_text(s, "12,045,967  =  12,045,967", 1.02, 4.78, 5.2, 0.45, 24, bold=True, color=WHITE)
-add_text(s, "predicted conversions   =   observed conversions", 1.02, 5.24, 4.6, 0.25, 9.0, color=PALE)
-add_line(s, 6.15, 4.82, 6.15, 5.64, color=BLUE_MID, width=1.0)
-add_text(s, "0 exceptions", 6.45, 4.78, 3.2, 0.34, 18, bold=True, color=WHITE)
-add_text(s, "on 9,232,796 continuous-path records", 6.45, 5.18, 4.0, 0.24, 9.0, color=PALE)
-add_text(s, "228-row\nhome-currency map", 10.05, 4.78, 2.3, 0.60, 10.0, bold=True, color=WHITE, line_spacing=1.05)
+add_rect(s, 0.75, 4.05, 11.83, 1.10, fill=BLUE, line=None, radius=0.10)
+add_text(s, "12,045,967  =  12,045,967", 1.02, 4.18, 5.2, 0.45, 24, bold=True, color=WHITE)
+add_text(s, "predicted conversions   =   observed conversions", 1.02, 4.58, 4.6, 0.25, 9.0, color=PALE)
+add_line(s, 6.15, 4.18, 6.15, 4.92, color=BLUE_MID, width=1.0)
+add_text(s, "0 exceptions", 6.45, 4.18, 3.2, 0.34, 18, bold=True, color=WHITE)
+add_text(s, "on 9,232,796 continuous-path records", 6.45, 4.54, 4.0, 0.24, 9.0, color=PALE)
+add_text(s, "228-row\nhome-currency map", 10.05, 4.18, 2.3, 0.60, 10.0, bold=True, color=WHITE, line_spacing=1.05)
 
 add_text(s, "Caveat: the NR home-currency tie is AUD vs EUR. The tie-break convention changes the exception count — disclosed, not hidden.",
-         0.75, 6.08, 11.83, 0.30, 9.4, color=CORAL, bold=True)
+         0.75, 5.35, 11.83, 0.28, 9.4, color=CORAL, bold=True)
+rule_and_reality(s,
+                 "Apply the 228-row home-currency map on continuous paths; predicted = observed, 0 exceptions.",
+                 "FX handling is an operational control: a deterministic rule plus a disclosed tie-break reduces silent errors (BCBS SRC-07).",
+                 y=5.85)
 footer(s, "D07", "R11_fx_rule_exceptions.csv; R11_H13_NR_tiebreak_summary.csv; R11_home_currency_map.csv", "AUDIT-VERIFIED (F04)")
 notes(s, "The rule is tested only on continuous paths, where the route is fully recorded. Predicted conversions equal observed conversions: 12,045,967, with zero exceptions on 9,232,796 records. "
          "The home-currency map has 228 rows. The NR tie between AUD and EUR changes the exception count, so we disclose the tie-break convention rather than claim a unique answer. "
@@ -425,10 +446,11 @@ s = new_slide()
 header(s, "D08 · FEATURE GROUP 4",
        "Duration rises with route complexity — an association, not causation",
        "Median settlement climbs from 140 s at 1 hop to 505.5 s at 4 hops. Hop 3 carries a small but statistically real elevation.",
-       title_size=27)
-add_picture_fit(s, CH / "E3_gap_hop.png", 0.75, 2.40, 11.83, 4.32)
-add_text(s, "Hop 3: 0.215% (z = 3.53). Hops 4–6: n = 331, 0 labelled — not estimable. Never report 0%.",
-         0.75, 6.52, 11.5, 0.24, 8.8, bold=True, color=CORAL)
+       title_size=27, compact=True)
+add_picture_fit(s, CH / "E3_gap_hop.png", 0.75, 2.22, 11.83, 4.02)
+rule_and_reality(s,
+                 "Report duration by hop count, not one network median; hop 3 = 0.215% (z = 3.53), hops 4–6 n = 331, 0 labelled — not estimable.",
+                 "Cross-border speed and transparency are G20 priorities; extra hops add operational latency (CPMI SRC-08).")
 footer(s, "D08", "V_N05_gap_hop_profile.csv; V_N05_hop3_vs_rest.csv; D1_gap_extra_profile.csv",
        "VERIFIED (hop 1/2) · PARTIALLY VERIFIED (N05 wording)")
 notes(s, "The ladder is 140, 293, 455.5 and 505.5 seconds for 1 to 4 hops. The 3-hop labelled rate is 0.215% with a 95% interval of 0.113 to 0.408, against 0.071% at 1 hop; z = 3.53, p = 0.0004. "
@@ -442,8 +464,11 @@ s = new_slide()
 header(s, "D09 · VALUE & TAIL",
        "A tiny extreme-value tail carries a disproportionate share of labels and value",
        "At ≥ $100M, 54.18% of rows are labelled vs 0.070% overall — but 45.82% of that tail is unlabelled. Only 0.73% ≥ $1M: tail only. Large is not a synonym for anomalous.",
-       title_size=26)
-add_picture_fit(s, CH / "D1_amount_histogram.png", 0.75, 2.42, 11.83, 4.30)
+       title_size=26, compact=True)
+add_picture_fit(s, CH / "D1_amount_histogram.png", 0.75, 2.22, 11.83, 4.02)
+rule_and_reality(s,
+                 "Prioritise the ≥ $100M tail for review; large is not anomalous and unlabelled ≠ normal.",
+                 "Fat-finger exposure concentrates in large payments (BCBS SRC-07): 1,118 FF rows ≥ $100k carry 18.0% of total value.")
 footer(s, "D09", "D4_log_amount_histogram.csv; V_N02_labeled_share_by_threshold.csv; V_N02_fatfinger_concentration.csv",
        "AUDIT-VERIFIED (F08) · VERIFIED (N02)")
 notes(s, "The top 100 amounts are 88% labelled, with a Wilson interval of 80.2 to 93.0. At 100 million dollars and above, 54.18% of rows are labelled, but 45.82% are not: large is not the same as anomalous. "
@@ -457,10 +482,11 @@ s = new_slide()
 header(s, "D10 · VALUE & ANOMALY",
        "Amount profiles separate the labels — type is not a shortcut",
        "Fat-finger 71× and CEO 5.6× are value-screenable; romance is 0.03× — small-amount, not high-frequency.",
-       title_size=28)
-add_picture_fit(s, CH / "C3_median_ratio_ci.png", 0.75, 2.40, 11.83, 4.30)
-add_text(s, "Romance frequency probe: 4.95 rows/account vs 25.57 baseline — frequency claim not supported. Unlabelled ≠ normal.",
-         0.75, 6.50, 11.5, 0.24, 8.8, bold=True, color=CORAL)
+       title_size=28, compact=True)
+add_picture_fit(s, CH / "C3_median_ratio_ci.png", 0.75, 2.22, 11.83, 4.02)
+rule_and_reality(s,
+                 "Screen fat-finger and CEO by amount; romance is small-amount — no amount or frequency filter (4.95 vs 25.57 rows/account).",
+                 "BEC is high-value with rapid recall needs (FBI IC3 SRC-01); romance is small-amount by payment method (FTC SRC-05). Unlabelled ≠ normal.")
 footer(s, "D10", "V_N02N03N04_anomaly_median_mw.csv; D1_anomaly_amount_profile.csv; V_N03_romance_frequency_probe.csv",
        "VERIFIED (N02/N04) · PARTIALLY VERIFIED (N03)")
 notes(s, "Fat-finger has a median of 260,241 dollars, 71.05 times baseline, with a bootstrap interval of 180,848 to 350,882. CEO scam is 5.625 times baseline at 20,602 dollars, interval 14,529 to 29,018. "
@@ -475,10 +501,11 @@ s = new_slide()
 header(s, "D11 · CALENDAR",
        "Calendar shapes volume — not risk",
        "Weekend volume is lower, but the labelled-rate difference is not significant (z = 1.84, p = 0.067).",
-       title_size=30)
-add_picture_fit(s, CH / "B1_daily_volume_rate.png", 0.75, 2.40, 11.83, 4.30)
-add_text(s, "93 days · April = 1 day (6,161 rows) · weekend 41,425 rows/day vs weekday 134,565",
-         0.75, 6.50, 11.5, 0.24, 8.8, bold=True, color=MUTED)
+       title_size=30, compact=True)
+add_picture_fit(s, CH / "B1_daily_volume_rate.png", 0.75, 2.22, 11.83, 4.02)
+rule_and_reality(s,
+                 "Calendar is capacity context, not risk: weekend 41,425 vs weekday 134,565 rows/day; rate difference not significant (z = 1.84, p = 0.067).",
+                 "Volume seasonality is industry-normal (CPMI SRC-09, context only); April = 1 day (6,161 rows), so normalise monthly views.")
 footer(s, "D11", "D2_daily_series.csv; V_N06_weekend_vs_weekday.csv", "VERIFIED (N06)")
 notes(s, "Daily volume varies strongly, and the weekend is lower: about 41,425 rows per day versus 134,565 on weekdays. But the labelled rate is 0.0744% on weekends and 0.0695% on weekdays; the difference is not significant, z = 1.84, p = 0.067. "
          "The window is 93 days, and April is a single day with 6,161 rows, so monthly views must normalise. Calendar is a capacity signal, not a risk signal.")
@@ -490,10 +517,11 @@ s = new_slide()
 header(s, "D12 · NETWORK",
        "The network is a web of reused pairs — reuse is the norm",
        "1,293,631 distinct pairs; 93.3% of rows sit in repeat pairs. HHI 0.0020/0.0027 — no single institution dominates.",
-       title_size=28)
-add_picture_fit(s, CH / "E1_top_pairs.png", 0.75, 2.40, 11.83, 4.30)
-add_text(s, "623,167 repeat pairs · mean 7.7 rows/pair, median 1 · top-10 share 8.95% / 11.30%",
-         0.75, 6.50, 11.5, 0.24, 8.8, bold=True, color=MUTED)
+       title_size=28, compact=True)
+add_picture_fit(s, CH / "E1_top_pairs.png", 0.75, 2.22, 11.83, 4.02)
+rule_and_reality(s,
+                 "Monitor pairs, not nodes: 623,167 repeat pairs carry 93.3% of rows; mean 7.7, median 1; top-10 share 8.95% / 11.30%.",
+                 "Correspondent banking is relationship-based; watch pairs rather than de-risk by cutting nodes (FATF SRC-10).")
 footer(s, "D12", "D3_pairs_top20_count.csv; V_N07_pairs_recalc.csv; D3_bic_concentration_summary.csv", "VERIFIED (N07)")
 notes(s, "There are 1,293,631 distinct ordering-beneficiary pairs. 623,167 repeat, and those repeat pairs carry 93.3% of rows. The mean is 7.7 rows per pair; the median is 1, because most distinct pairs occur once. "
          "Concentration is low: HHI is 0.0020 on the ordering side and 0.0027 on the beneficiary side; top-10 shares are 8.95% and 11.30%. "

@@ -177,7 +177,7 @@ Build in **D-order**, take content from **S-pages**. Never write an S-number on 
 ```
 06/dashboard/  UMDAC_Dashboard_v1.pbix  ·  UMDAC_Dashboard_v1.pdf  ·  screenshots/A_overview.png
 06/dashboard/charts/  A1–E3 PNGs · 00_contact_sheet.png · CHARTS_INDEX.md · build_charts.py
-06/deck/       UMDAC_Deck_v1.pptx       ·  UMDAC_Deck_v1.pdf       ·  charts/D09_tail.png
+06/deck/       UMDAC_Deck_v1.pptx       ·  isomorphx_slides.pdf     ·  charts/D09_tail.png
 ```
 
 Version with `v1`, `v2`, `v3`; never `final`, `final2`, `latest`. The commit history is the version control.

@@ -22,6 +22,6 @@ dashboard/UMDAC_Dashboard_v1.pbix
 dashboard/UMDAC_Dashboard_v1.pdf
 dashboard/screenshots/A_overview.png
 deck/UMDAC_Deck_v1.pptx
-deck/UMDAC_Deck_v1.pdf
+deck/isomorphx_slides.pdf
 deck/charts/D09_tail.png
 ```

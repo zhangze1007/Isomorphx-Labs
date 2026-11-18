@@ -117,13 +117,20 @@ for page, phrases in per_page.items():
         check(phrase.lower() in slides[page - 1][0].lower(),
               f"D{page:02d}: missing {phrase!r}")
 
+# Official Submission Format: restate the rule and explain the real-world behaviour.
+for page in range(5, 13):
+    text = slides[page - 1][0]
+    check("RULE · " in text, f"D{page:02d}: missing RULE line")
+    check("REAL-WORLD · " in text, f"D{page:02d}: missing REAL-WORLD line")
+    check("SRC-" in text, f"D{page:02d}: REAL-WORLD line has no SRC anchor")
+
 # ------------------------------------------------------------ exact numbers
 NUMBERS = [
     "59/62", "12,045,967", "9,232,796", "767,204", "88/100", "54.18%",
     "0.73%", "0.070%", "0.215%", "1,293,631", "93.3%", "0.0020",
     "0.0027", "623,167", "7.7", "median 1", "0.0032", "0.7071",
     "4.99%", "95.17%", "1.84", "0.067", "41,425", "134,565",
-    "4.95", "25.57", "505.5", "331", "45.82%", "321,148",
+    "4.95", "25.57", "505.5", "331", "45.82%", "321,148", "18.0%",
 ]
 for num in NUMBERS:
     check(num.lower() in all_on_slide.lower(), f"missing exact number: {num}")
