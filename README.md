@@ -136,7 +136,8 @@ Build in **D-order**, take content from **S-pages**. Never write an S-number on 
 00_official_brief/           Official documents (5 PDFs): handbook, judging criteria, rules,
                              submission format, case study. Read before arguing about scope.
 01_teammate_analysis/        Yee Syuen's R track: handover_package (34 files), earliest a_DATATHON,
-                             transaction-classification docx, column map.
+                             transaction-classification docx, column map, plus
+                             followup_2026-11-18/ (drop folder for the pending N08–N10 artifacts).
 02_audit_package/            Audit package: revised dossier, CHANGELOG, MANIFEST, 27 evidence CSVs,
                              7 SQL files, 12 charts, build scripts.
 03_analysis_extension/       Analysis extension v11: FINDINGS_SUMMARY.xlsx (19 findings), D1–D5
