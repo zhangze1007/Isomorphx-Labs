@@ -454,7 +454,7 @@ The v12 report left N08–N10 `AWAITING VALIDATION`. On 2026-11-18 Yee Syuen rep
 | **N09** | Awaiting | PASS in the follow-up R rerun | `REPORTED — artifact pending`. May be described as "reproduced in the follow-up R run" only after attribution and artifact |
 | **N10** | Awaiting | PASS in the follow-up R rerun | Same as N09 |
 
-**To upgrade any of these to `VERIFIED`**, commit under `01/followup_2026-11-18/`:
+**To upgrade any of these to `VERIFIED`**, commit under `01/followup_2026-11-18/` (requirements: `01/followup_2026-11-18/README.md`):
 
 1. the R script (or notebook) that produces the result;
 2. the output CSV/JSON with the denominator visible;
