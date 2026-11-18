@@ -1,4 +1,4 @@
-# Slide Content Handover — UMDAC Datathon 2026 (for Shelley)
+# Slide Content Handover — UMDAC Datathon 2026 (for Yee Syuen)
 
 **Built:** 2026-11-17 · **Author:** Business Analyst · **Companion:** `01/02/03/04/06` in this folder
 **Structural rule:** this handover **mirrors the existing 17-slide Preliminary Outline** (`UMDAC_Datathon2026_Validation_and_Slide_Outline\UMDAC_Datathon2026_Preliminary_Slide_Outline.md`, S01–S17 + B1–B5). It does **not** introduce a competing structure — it supplies the content, wording and evidence to populate that outline. If the official rubric forces re-mapping, move content, don't rewrite it.
@@ -160,7 +160,7 @@
 - **B4 Reproducibility** — audit SQL + v12/v12b commands; seeds 42 / 2026.
 - **B5 Coverage matrix** — 7 areas × existing/new/open.
 
-## Final pre-flight checklist (Shelley)
+## Final pre-flight checklist (Yee Syuen)
 
 1. Every number has a status chip; no number appears without its interval where one exists (CEO, FF, Romance, top-100, weekend rates).
 2. Grep the deck for the banned phrases: "independent of transaction type", "high-frequency", "duration driver", "weekend risk", "dominant hub". None may survive.

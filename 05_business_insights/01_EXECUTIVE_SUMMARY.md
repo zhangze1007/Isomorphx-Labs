@@ -63,6 +63,5 @@ Supporting/context material (Tier 2–3, on slides but not headline): F06 endpoi
 
 | Teammate | Deliverable | Entry point |
 |---|---|---|
-| **Shelley (slides)** | `05_SLIDE_CONTENT_HANDOVER.md` | Slide-by-slide content, mirroring S01–S17 of the Preliminary Slide Outline (no competing structure) |
+| **Yee Syuen (slides + analysis)** | `05_SLIDE_CONTENT_HANDOVER.md` | Slide-by-slide content, mirroring S01–S17 of the Preliminary Slide Outline (no competing structure); next validation round: N08–N10 (v13 protocol) and the pair-level romance frequency probe (N03 hypothesis) |
 | **Cheryl (Power BI)** | `06_POWER_BI_INSIGHT_HANDOVER.md` | 5 dashboard sections mapped to the 12 PBI_FEED CSVs |
-| **Yee Syuen (analysis)** | next validation round | N08–N10 (v13 protocol), pair-level romance frequency probe (N03 hypothesis) |
