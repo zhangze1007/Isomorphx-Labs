@@ -1,0 +1,6 @@
+rule,violations,status
+Direct has exactly 2 participants,0,PASS
+Indirect has at least 3 participants,0,PASS
+Covered has at least 3 participants,0,PASS
+Conversions <= participants - 1,0,PASS
+Path length >= participants,0,PASS

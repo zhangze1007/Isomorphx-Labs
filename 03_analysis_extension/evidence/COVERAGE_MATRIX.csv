@@ -1,0 +1,8 @@
+Area,Existing,New,Open
+Transaction Classification,"(audit) R14 party combos, fig11","(v11) type x participants contingency, V=0.7071",funnel visual type -> participants -> value
+Payment Routing,"(audit) R4 dots==extra, R19 endpoint mismatch, RH1 IBAN, fig12",(v11) duration + anomaly by hidden hops (fig19),path-level routing map (needs PBI custom visual)
+Currency Conversion,"(audit) F2 map, R11 rule + ties, fig01",(v11) anomaly rate by conversion level (N10),per-currency conversion chains
+Transaction Duration,"(audit) R7 min/max, R13 ladder, fig02/03",(v11) median bootstrap CI; quantiles,duration by hour-of-day (optional)
+Transaction Amount,"(audit) A4 bands, FF concentration, fig06/11","(v11) skew/kurtosis, quantiles, round amounts, top-100 table",none major
+Anomaly,"(audit) A1 romance buckets, A2 twin keys, fig05","(v11) type independence (N01), amount profiles (N02-04), top-100 88% labeled",unlabeled 99.93% - labeling narrative for slides
+Temporal,"(audit) R15 calendar, R16 dow, fig07-10",(v11) daily series + hour x dow + weekend test (N06),month normalization already handled (fig10)

@@ -1,0 +1,11 @@
+metric,value
+n_rows,10000000.0
+distinct_exact_values,3464639.0
+largest_run_size,35650.0
+largest_run_amount_usd,10000.0
+rows_in_runs_ge_1000,276337.0
+runs_ge_1000,76.0
+tie_term_sum_t3_minus_t,104943739051014.0
+corr_term_tie_term_over_N_N1,1.0494374954538896
+variance_factor_N_plus_1_minus_corr,9999999.950562505
+var_tie_over_var_plain,0.999999895056261

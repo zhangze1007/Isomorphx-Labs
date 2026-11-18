@@ -1,0 +1,6 @@
+metric,num,den,pct
+FF rows >= $100k / all FF rows,1118.0,1940.0,57.63
+FF rows >= $1M / all FF rows,769.0,1940.0,39.64
+FF value >= $100k / all FF value,,,99.92
+FF value >= $100k / all payment value,,,18.0
+FF rows >= $100k / all rows >= $100k,1118.0,968648.0,0.1154

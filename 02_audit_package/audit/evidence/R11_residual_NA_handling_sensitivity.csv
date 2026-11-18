@@ -1,0 +1,3 @@
+variant,n,neg_r,r_gt_extra,nvp0,mean_r,rows_with_different_r
+NA mapped to NAD (primary; map as defined),767204,0,0,321148,0.8741,0
+NA treated as unmapped ('?' sentinel),767204,0,0,321148,0.8741,0

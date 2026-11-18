@@ -1,0 +1,6 @@
+dimension,grp,mismatch_rows,population_rows,pct_of_mismatches,pct_of_population
+qflag,Y,460440.0,9232796,46.19,46.16
+qflag,N,37959.0,767204,3.81,3.84
+type,Direct,315047.0,6323280,31.61,31.62
+type,Indirect,162838.0,3260758,16.34,16.3
+type,Covered,20514.0,415962,2.06,2.08

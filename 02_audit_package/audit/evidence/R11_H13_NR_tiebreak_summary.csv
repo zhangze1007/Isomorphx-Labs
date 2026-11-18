@@ -1,0 +1,7 @@
+metric,convention,value,note
+R11 visible-path exception rows,NR->AUD (alphabetical tie-break; adopted),0,"predicted == observed on all 9,232,796 visible paths (sum pred = sum obs = 12,045,967)"
+R11 visible-path exception rows,NR->EUR (as-exported F2 map; alternative),3,rows in R11_fx_rule_exceptions.csv; 0.0000325%% of visible paths
+R11 residual model (gapped paths),AUD tie-break + '?' sentinel for unmapped countries,mean 0.8741,"n=767,204, neg_r=0, r>extra=0, nvp0=321,148, min=0, max=4"
+H13 third-currency Direct conv=0 rows,NR->AUD (adopted),13713,value used in revised dossier
+H13 third-currency Direct conv=0 rows,NR->EUR (alternative),13713,sensitivity: 0 rows
+conv == participants-1 equality rate (non-Direct),convention-independent,68.9,4 of 4 non-Direct rows at equality; all-rows rate 78.65%

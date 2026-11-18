@@ -1,0 +1,2 @@
+romance_rows,distinct_ordering_accounts,distinct_beneficiary_accounts,rows_per_ordering_account,baseline_rows_per_ordering_account,baseline_median_rows_per_account,baseline_max_rows_per_account,max_rows_single_romance_account,verdict_note
+2476,500,378,4.952,25.566816317764847,3.0,75803,8,see report

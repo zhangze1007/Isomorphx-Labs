@@ -1,0 +1,4 @@
+cc,qflag,segment_occurrences,in_F2_map
+ER,Y,2,N (0 Direct ordering rows -> '?' sentinel)
+NA,N,1125,"Y (home=NAD, mode n=2677 Direct rows)"
+NA,Y,11375,"Y (home=NAD, mode n=2677 Direct rows)"

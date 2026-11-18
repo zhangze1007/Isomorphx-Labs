@@ -1,0 +1,37 @@
+column_name,type,missing_or_blank,example
+DISCLAIMER,character,9999999,"WARNING: This dataset contains purely fictitious data that has been generated exclusively through hard-coded rules, NumPy 'random number' calls and the Python Faker library.
+This dataset does not represent any real payment transactions, and therefore any resemblance to real data is purely coincidental.
+
+Swift disclaims all liability for any decisions based on this dataset, and for their consequences.
+
+This is a fictitious dataset created for the UMDAC Datathon 2026.
+
+SWIFT © 2026. All rights reserved."
+EPOCH_SECONDS,numeric,0,1685363344
+CURRENCY_CODE,character,0,USD
+USD_AMOUNT,numeric,0,500
+ORDERING_BIC8,character,0,0621US30
+BENEFICIARY_BIC8,character,0,0219US30
+BIC8_PATH,character,0,0621US30;0219US30
+TOTAL_DURATION,integer,0,4
+CONTINUITY_QFLAG,character,0,Y
+CURRENCY_CONVERSION_COUNT,integer,0,0
+PARTICIPANT_COUNT,integer,0,2
+TRANSACTION_TYPE_CODE,character,0,Direct
+ORDERING_ACCOUNT,character,0,_FAKE_00.-0/0092Y9262
+BENEFICIARY_ACCOUNT,character,0,_FAKE_0009559K28N
+ORDERING_DETAILS,character,0,"/00.-0/0092Y9262
+SCHULTZ PLC 38626 CHRISTENSEN GARDE
+N 30410 US
+8530276"
+ORDERING_TOKENS,character,0,"/<chr:99.-9/9999A9999>
+<line_break:35><business:7> <company_keyword:3> <other_words:2> <street:18> <post_code:US:5> <country_code:US>
+<numerical:7>"
+BENEFICIARY_DETAILS,character,0,"/0009559K28N
+S MRDHAA 66 SIRAJROAD 2711 GAAIBAAN
+DHAA BD"
+BENEFICIARY_TOKENS,character,0,"/<chr:9999999A99A>
+<line_break:35><chr:A> <last_name:6> <chr:99> <street:9> <post_code:BD:4> <city:BD:12> <country_code:BD>"
+ORDERING_TYPE,character,0,B
+BENEFICIARY_TYPE,character,0,C
+ANOMALY_TYPE,character,9992994,""

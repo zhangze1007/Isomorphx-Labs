@@ -1,0 +1,28 @@
+definition,key,median_duration_s,n
+pooled by participants (all types),parts=2,39.0,6323280
+pooled by participants (all types),parts=3,126.0,2324319
+pooled by participants (all types),parts=4,418.0,855386
+pooled by participants (all types),parts=5,590.0,314014
+pooled by participants (all types),parts=6,796.0,115701
+pooled by participants (all types),parts=7,1033.0,42622
+pooled by participants (all types),parts=8,1236.0,15481
+pooled by participants (all types),parts=14,2660.0,43
+pooled by conversions (all types),conv=0,47.0,1086531
+pooled by conversions (all types),conv=1,41.0,5895841
+pooled by conversions (all types),conv=2,181.0,2017992
+pooled by conversions (all types),conv=5,895.0,73963
+pooled by conversions (all types),conv=12,2508.5,36
+type cell (Indirect/Covered x participants),parts=3 type=Covered,288.0,263063
+type cell (Indirect/Covered x participants),parts=3 type=Indirect,87.0,2061256
+type cell (Indirect/Covered x participants),parts=4 type=Covered,445.0,96570
+type cell (Indirect/Covered x participants),parts=4 type=Indirect,412.0,758816
+type cell (Indirect/Covered x participants),parts=5 type=Covered,587.0,35590
+type cell (Indirect/Covered x participants),parts=5 type=Indirect,591.0,278424
+type cell (Indirect/Covered x participants),parts=6 type=Covered,752.0,13080
+type cell (Indirect/Covered x participants),parts=6 type=Indirect,802.0,102621
+type cell (Indirect/Covered x participants),parts=7 type=Covered,941.0,4825
+type cell (Indirect/Covered x participants),parts=7 type=Indirect,1043.0,37797
+type cell (Indirect/Covered x participants),parts=8 type=Covered,1130.0,1770
+type cell (Indirect/Covered x participants),parts=8 type=Indirect,1248.0,13711
+type cell (Indirect/Covered x participants),parts=14 type=Covered,3564.0,8
+type cell (Indirect/Covered x participants),parts=14 type=Indirect,2126.0,35

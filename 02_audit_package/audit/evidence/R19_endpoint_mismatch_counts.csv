@@ -1,0 +1,9 @@
+metric,value,denominator,note
+rows_total,10000000,10000000,all payments
+first_entry_mismatch,498399,10000000,4.98%
+last_entry_mismatch,499265,10000000,4.99%
+both_endpoints_mismatch,24693,10000000,0.247%
+first_mm: endpoint absent from path,496342,498399,99.59% of first mismatches
+first_mm: country differs,474324,498399,95.17% of first mismatches
+first_mm: type Direct,315047,498399,composition check vs population 63.2%%
+first_mm: QFLAG=N,37959,498399,composition check vs population 7.7%%

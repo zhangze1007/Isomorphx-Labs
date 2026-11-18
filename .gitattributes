@@ -1,0 +1,3 @@
+# Keep every byte exactly as delivered. These are audit artifacts;
+# line-ending normalisation would break SHA-256 identity claims.
+* -text

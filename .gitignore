@@ -1,0 +1,41 @@
+# ---- Raw / large data: never commit (see root README rule 4) ----
+swift_umdac_datathon_2026_fictitious_payment_data.csv
+*.csv.tmp
+# raw data only: the 4.6 GB official CSV and any extract of it
+data/*.csv
+raw/*.csv
+!*/evidence/*.csv
+!*/validation/*.csv
+!*/eda/*.csv
+!*/statistics/*.csv
+
+# ---- R working artefacts ----
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+
+# ---- DuckDB / DB / notebooks ----
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+.ipynb_checkpoints/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- Office / OS junk ----
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- secrets ----
+.env
+*.pem

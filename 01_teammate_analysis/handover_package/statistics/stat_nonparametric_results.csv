@@ -1,0 +1,3 @@
+test,statistic,p_value
+Kruskal-Wallis: Amount x Anomaly Type,2674.00175821891,0
+Wilcoxon: Indirect vs Covered Conversion Count,674153621767.5,6.4309564081426e-12

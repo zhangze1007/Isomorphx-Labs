@@ -1,0 +1,2 @@
+original_row,duplicate_row,exact_match,anomaly_type
+3487189,3487191,TRUE,DUPLICATE_PAYMENT

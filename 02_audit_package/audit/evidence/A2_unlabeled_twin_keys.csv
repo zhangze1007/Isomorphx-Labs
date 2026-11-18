@@ -1,0 +1,3 @@
+key_definition,unlabeled_twin_rows
+"pair+currency+amount (strict, as stated in A5 key)",0
+pair+currency (loose; ignores amount),2

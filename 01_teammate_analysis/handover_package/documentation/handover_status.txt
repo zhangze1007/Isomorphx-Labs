@@ -1,0 +1,19 @@
+FINAL HANDOVER PACKAGE REPORT
+========================================
+Project folder: C:/Users/yeet/Documents/a_DATATHON
+Package folder: C:/Users/yeet/Documents/a_DATATHON/handover_package
+
+Scripts copied: 4 / 4
+Backup scripts copied: 1 / 1
+Validation CSVs copied: 10 / 10
+EDA CSVs copied: 14 / 14
+Statistical CSVs copied: 4 / 4
+Documentation files copied: 1 / 1
+
+Total package files copied: 34 / 34
+
+Datasets present in original folder: 3 / 3
+
+PACKAGE STATUS: ALL EXPECTED FILES COPIED
+
+Original project files were not moved or deleted.
