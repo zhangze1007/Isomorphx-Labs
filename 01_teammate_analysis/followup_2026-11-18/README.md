@@ -18,6 +18,18 @@
 3. **494 pairs:** the exact definition. Is it "pairs with **at least one** Romance-labelled transaction" or "Romance-only pairs"? State the denominator (1,293,631 distinct pairs).
 4. **Seed / determinism:** how a reviewer reproduces the same output.
 
+## Cross-check already supplied (2026-11-19)
+
+`N08_duckdb_crosscheck.md` + `n08_duckdb_crosscheck.sql` + `n08_duckdb_crosscheck.csv`
+record a live read-only query of the original `swift.duckdb` (DuckDB 2.0.0):
+`COUNT(DISTINCT BENEFICIARY_ACCOUNT)` = **2,590,877**, matching the committed
+`V_N07_accounts_recalc.csv`. The 600-account gap is explained: 57,139 distinct
+beneficiary IDs carry a trailing space, and trimming collapses 600 of them onto
+an existing ID, giving **2,590,277**. This is a whitespace-collapse discrepancy,
+not a data error. Status should become `DISCREPANCY DISCLOSED — explained`,
+but N08 stays `REPORTED — artifact pending` until the three core files below
+are committed.
+
 ## Rules
 
 - Do **not** edit `04_validation_and_outline/VALIDATION_REPORT_N01_N07.md`. The v12 report is frozen; this is a separate follow-up layer.

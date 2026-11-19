@@ -1,0 +1,7 @@
+check_id,metric,value,n,denominator,method,seed
+N08-db-rows,payments row count,10000000,,official CSV SHA-256 86762A76...D8363,duckdb 2.0.0 read-only count(*),n/a
+N08-db-ord,distinct ordering accounts,391132,10000000,,count(DISTINCT ORDERING_ACCOUNT),n/a
+N08-db-ben,distinct beneficiary accounts,2590877,10000000,,count(DISTINCT BENEFICIARY_ACCOUNT),n/a
+N08-db-ben-trim,distinct beneficiary accounts after trim,2590277,10000000,,count(DISTINCT trim(BENEFICIARY_ACCOUNT)),n/a
+N08-db-ben-padded,distinct padded beneficiary accounts,57139,2590877,,DISTINCT b WHERE b <> trim(b),n/a
+N08-db-ben-collide,padded variants colliding with an unpadded account,600,57139,,trim(b) IN (SELECT DISTINCT b FROM payments),n/a
