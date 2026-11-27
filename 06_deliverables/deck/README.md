@@ -1,80 +1,31 @@
-# Deck output — joint build (Zhang Ze + Yee Syuen)
+# Presentation Deck — TEAM Σ ISOMORPH X (`19 Slides`)
 
-**Structure:** `04_validation_and_outline/UMDAC_Datathon2026_19_Slide_Content_Workbook.docx` — pages **D01–D19**
-**Which library page feeds which deck page:** `04_validation_and_outline/SLIDE_MAP_19_to_17.md`
-**Content and wording:** `05_business_insights/05_SLIDE_CONTENT_HANDOVER.md` (S01–S17 content library — *not* deck order)
-**Numbers:** `04_validation_and_outline/VALIDATION_REPORT_N01_N07.md`
-**Build steps:** root `README.md` §8.3
+- **Final PDF:** [`Sigma_IsoMorph_X_Slides_FINAL.pdf`](./Sigma_IsoMorph_X_Slides_FINAL.pdf) (`2.02 MB`, 19 pages, `1440×810` 16:9 widescreen)
+- **Page-by-Page Previews:** [`preview/slide_p01.png`](./preview/slide_p01.png) through [`preview/slide_p19.png`](./preview/slide_p19.png)
+- **Reproducible Source & Build Scripts:** [`src/build_slides_final_v5.py`](./src/build_slides_final_v5.py) · [`src/build_charts_slides_v3.py`](./src/build_charts_slides_v3.py) · [`src/slides_final_v5.html`](./src/slides_final_v5.html)
 
-> Do **not** build 17 slides from S01–S17. The 17-page outline is a content library; the deck is 19 pages in D-order. Never print an S-number on a slide.
+---
 
-> The 19-page deck here replaces the 28-page Canva export, which exceeded the official 10–20 page limit and contained another company's template residue. See `INCOMING_CANVA_AUDIT.md`.
+## Slide-by-Slide Map & Analytical Figures
 
-## Files
-
-| File | Role |
-|---|---|
-| `build_deck.py` | Builds all 19 slides from committed evidence. Edit this, not the PPTX. |
-| `qa_deck.py` | Automated content QA: wording, numbers, fonts, footers, chips, notes. |
-| `UMDAC_Deck_v1.pptx` | Submission deck — import into Canva here for final edits. |
-| `isomorphx_slides.pdf` | Submission PDF — 19 pages, named to the official `teamname_slides` convention. |
-| `charts_crop/` | Charts cropped from `../dashboard/charts/` (committed chart set). |
-| `preview/` | Per-page PNGs + `00_contact_sheet.png` for visual QA. |
-| `INCOMING_CANVA_AUDIT.md` | Page-by-page audit of the original 28-page export. |
-| `INCOMING_CANVA_TEXT.txt` / `incoming_pages/00_contact_sheet.png` | Extracted text and contact sheet of the original export (audit evidence). |
-
-## Rebuild
-
-```bash
-python 06_deliverables/deck/build_deck.py
-python 06_deliverables/deck/qa_deck.py
-```
-
-Then re-export the PDF (PowerPoint → Save As PDF) and re-render `preview/`.
-Requires `python-pptx`, `Pillow` and Inter installed per-user.
-
-## What to commit here
-
-```
-UMDAC_Deck_v1.pptx
-isomorphx_slides.pdf
-build_deck.py
-qa_deck.py
-charts_crop/
-charts/D09_tail.png   (only charts you built yourself; reference figures stay in 03_analysis_extension/charts)
-```
-
-## Before you commit
-
-- [x] 19 pages, titles exactly D01–D19.
-- [ ] Every page has one lead and one reviewer; reviewer has signed off (`04_validation_and_outline/SLIDE_MAP_19_to_17.md` §1).
-- [x] Every number has a status chip and a source line in the footer (enforced by `qa_deck.py`).
-- [x] D05–D12 each restate a `RULE` and anchor it in `REAL-WORLD` economic behaviour with an SRC ID.
-- [x] Speaker notes written for all pages.
-- [x] Submission PDF named `isomorphx_slides.pdf` (`teamname_slides` convention).
-- [x] Grep for banned phrases: `high-frequency` (as a positive claim), `independent of transaction type`, `driver`, `weekend risk`, `dominant hub` — zero hits.
-- [x] Real-world figures (SRC-IDs) visually separated from dataset figures; no `UNV-` citations.
-- [x] N08–N10, if used, carry `REPORTED — artifact pending` (not `VERIFIED`).
-- [ ] 12-minute run-through timed; the 17-page cut path is documented in root `README.md` §8.6.
-- [x] Dashboard exports (pages A/D/E) match D04 / D09 / D08+D12.
-
-## Design contract
-
-- 13.333 × 7.5 in (16:9), Inter Regular/Bold, deep blue `#1800AD` on white.
-- Every page carries a source line, a status chip, the synthetic-data footer and a page counter.
-- Charts are cropped from the committed dashboard charts — never regenerated from the raw CSV, and the raw CSV is never committed.
-- Log axes are kept on amount charts; CIs and denominators are shown or spoken on every quantitative page.
-
-## Wording guards enforced by `qa_deck.py`
-
-- N01: "practically negligible association" — never "independence".
-- N03: "small-amount" — never "high-frequency" as a positive claim.
-- N05: hops 4–6 are "not estimable", never "0%"; use "association, not causation".
-- N06: weekend labelled-rate difference is "not significant" (z = 1.84).
-- N07: "reuse is the norm", never "dominant hub".
-- Unlabelled ≠ normal; large is not a synonym for anomalous.
-- N08–N10 and the 494-pair definition stay `REPORTED — artifact pending`.
-
-## Handoff
-
-Import `UMDAC_Deck_v1.pptx` into Canva for any final brand edits, then export as `isomorphx_slides.pdf` (the required `teamname_slides` naming). Do **not** re-add pages 17–28 of the old export. Then open a PR with the PDF attached and ask Cheryl for the consistency read.
+| Slide | Section / Kicker | Headline | Analytical Visual / Figure Caption | Verification Chip |
+| :---: | :--- | :--- | :--- | :--- |
+| **01** | Cover | `RECONSTRUCTING THE RULES BEHIND 10 MILLION CROSS-BORDER PAYMENTS` | Title slide (`TEAM Σ ISOMORPH X · UMDAC DATATHON 2026`) | — |
+| **02** | Problem Statement | `THE CHALLENGE: HOW PAYMENT FEATURES INTERACT` | 3 Pillars: *What We Observe* · *What We Must Infer* · *Why It Is Hard* | — |
+| **03** | Methodology | `FROM RAW DATA TO RECONSTRUCTED RULES` | **Analytical Pipeline:** 7-stage workflow from raw payment logs to audited rules | — |
+| **04** | Data Validation | `REPRODUCIBLE CLAIMS, TRANSPARENT CAVEATS` | **Validation Match Matrix:** 62 single-validator `v12` checks across `N01`–`N07` (`59/62` pass) | `MIXED · 59/62 PASS (v12)` |
+| **05** | Finding 01 · Transaction Type | `TRANSACTION TYPE SHOWS STRUCTURE, NOT RISK` | **Figure 1.** Labelled anomaly rate across transaction types (95% Wilson CI; `V = 0.0032`) | `PARTIALLY VERIFIED (N01 WORDING)` |
+| **06** | Finding 02 · Payment Routing | `VISIBLE AND HIDDEN SEGMENTS SHOW A MEASURABLE PATH` | **Figure 2.** Reconstructed visible vs. hidden payment routing segments (`767,204` gapped rows, `831,251` hidden hops) | `AUDIT-VERIFIED (F02, F06)` |
+| **07** | Finding 03 · Currencies & FX | `CURRENCY CONVERSION FOLLOWS AN EXPLAINABLE RULE` | **Figure 3.** Deterministic home-currency FX conversion workflow (`12,045,967 = 12,045,967`, `0` exceptions under `NR → AUD`) | `AUDIT-VERIFIED (F04, F05)` |
+| **08** | Finding 04 · Duration | `MORE HOPS MEAN LONGER DURATION, NOT PROVEN CAUSATION` | **Figure 4.** Median settlement duration and labelled anomaly rate by hidden-hop count (`140.0 s` to `505.5 s`) | `VERIFIED (HOP 1/2) · PARTIALLY VERIFIED (N05)` |
+| **09** | Finding 05 · Extreme Tail | `EXTREME PAYMENTS CONCENTRATE ANOMALIES AND VALUE` | **Figure 5.** U-shaped labelled anomaly rate across log USD amount bins (`54.18%` labelled at `≥ $100M`) | `AUDIT-VERIFIED (F08) · VERIFIED (N02)` |
+| **10** | Finding 06 · Anomaly Profiles | `EACH ANOMALY LABEL HAS A DISTINCT AMOUNT PROFILE` | **Figure 6.** Anomaly amount profiles: median USD ratio vs. fixed unlabelled baseline (`$3,662.58`; 10k bootstrap CI) | `VERIFIED (N02/N04) · PARTIALLY VERIFIED (N03)` |
+| **11** | Finding 07 · Calendar & Timing | `CALENDAR SHAPES VOLUME WITHOUT PROVEN WEEKEND RISK UPLIFT` | **Figure 7.** Daily transaction volume and centered 7-day weighted labelled rate (`3.25×` weekday/weekend volume; `p = 0.067`) | `VERIFIED (N06)` |
+| **12** | Finding 08 · Bank Network | `THE NETWORK RUNS ON REUSED BANK PAIRS` | **Figure 8.** Top 20 ordering-to-beneficiary bank pairs by volume (`93.3%` of flow in `623,167` repeat pairs; `HHI 0.0020`) | `VERIFIED (N07)` |
+| **13** | Synthesis | `8 FINDINGS FORM ONE MONITORING LOGIC` | **Finding Synthesis Matrix:** 7 core insights (`1` to `7`) + calendar baseline mapped to Dashboard `D1–D8` | `MIXED · SEE PAGE CHIPS` |
+| **14** | Economic Interpretation | `3 ECONOMIC FORCES EXPLAIN ALL 8 RULES` | **Economic Mechanism Framework:** Intermediation Cost · Anomaly Incentives · Operating Rhythm | `ECONOMIC REASONING · SYNTHESIS` |
+| **15** | Monitoring Model | `2-LANE MONITORING: EXTREME VALUES AND CONTEXT` | **Two-Lane Monitoring Framework:** Lane 01 Extreme-Value Review + Lane 02 Behavioural Context | `SYNTHESIS · PROPOSED MODEL` |
+| **16** | Practical Controls | `TURNING EVIDENCE INTO PRACTICAL CONTROLS` | **Proposed Control Workflow:** 3-step analyst sequence (*Prioritise → Interpret → Validate*) | `RECOMMENDATIONS · PROPOSED` |
+| **17** | Limitations | `WHAT THIS DATASET CAN AND CANNOT PROVE` | **Evidentiary Boundary Matrix:** Confirmed analytical scope vs. unproven inferences & disclosed caveats | `DISCLOSED CAVEATS` |
+| **18** | References | `REAL-WORLD REFERENCES & VERIFICATION STATUS` | 7 verified external sources (`SRC-01/03/05/07/08/10/11`) in APA 7th format + Governance Note | `REFERENCES · MIXED VERIFICATION` |
+| **19** | Conclusion | `A CLEAR RULE CHAIN BUILDS A BETTER RISK LENS` | 3 Closing Pillars: *Monitor pairs, not nodes* · *Separate the lanes* · *Keep the chip* | `CLOSING · EVIDENCE-LINKED` |

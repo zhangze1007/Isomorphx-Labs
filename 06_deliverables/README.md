@@ -1,27 +1,23 @@
-# 06 — Deliverables (working area)
+# 06 — Final Competition Deliverables & Independent Audit Package
 
-This is where the two build artifacts live. Nothing here is source material — it is **output**.
+This directory contains the final, audit-verified submission deliverables for **TEAM Σ ISOMORPH X** (UMDAC Datathon 2026), together with full page-by-page PNG previews, reproducible build scripts, and the independent evidence audit reports.
 
-| Folder | Owner | Put here |
-|---|---|---|
-| `dashboard/` | Cheryl | `UMDAC_Dashboard_v1.pbix` (or a link + PDF if over 25 MB), exported PDF, screenshots |
-| `deck/` | Zhang Ze + Yee Syuen (joint; per-page leads) | `UMDAC_Deck_v1.pptx`, exported PDF, chart exports used on slides |
+---
 
-## Rules
+## Deliverable Index
 
-1. **Version numbers, not adjectives.** `v1`, `v2`, `v3` — never `final`, `final2`, `latest`.
-2. **Do not commit files over 25 MB.** GitHub warns above 50 MB and blocks above 100 MB. Put large files on the shared drive and commit a short `README.md` in the subfolder with the link, plus a PDF export.
-3. **Never commit the raw 4.6 GB CSV, RDS, or DuckDB files** — `.gitignore` already blocks them.
-4. **Every deliverable must pass the gates** in the root `README.md` §10 before it is merged.
-5. When you publish a new version, keep the previous one. The history is the audit trail; do not overwrite `v1` with `v2` in the same commit.
+| Subfolder | Primary Artifacts | Pages / Size | Description |
+| :--- | :--- | :--- | :--- |
+| **[`deck/`](./deck/)** | [`Sigma_IsoMorph_X_Slides_FINAL.pdf`](./deck/Sigma_IsoMorph_X_Slides_FINAL.pdf) | 19 slides (`2.02 MB`) | Executive presentation reconstructing deterministic & statistical rules across 10M cross-border payment records, with real-world correspondent-banking economics (`SRC-01` to `SRC-11`) and 3D tactile card architecture. |
+| **[`dashboard/`](./dashboard/)** | [`Sigma_IsoMorph_X_Dashboard_FINAL.pdf`](./dashboard/Sigma_IsoMorph_X_Dashboard_FINAL.pdf)<br>[`Sigma_IsoMorph_X_Dashboard.pbix`](./dashboard/Sigma_IsoMorph_X_Dashboard.pbix) | 8 pages (`2.90 MB`)<br>Power BI (`480 KB`) | Multi-page analytical dashboard (`D1` Overview + `D2–D8` Feature Groups) built directly from the 12 validated evidence CSV feeds in [`../03_analysis_extension/evidence/`](../03_analysis_extension/evidence/). |
+| **[`audit/`](./audit/)** | [`MASTER_AUDIT_REPORT.md`](./audit/MASTER_AUDIT_REPORT.md)<br>[`POST_CORRECTION_REPORT.md`](./audit/POST_CORRECTION_REPORT.md) | 22-point audit (`CP-01`–`CP-22`) | Independent formula, denominator, statistical CI, and cross-document consistency audit report + automated verification script (`verify_v5_final.py`). |
 
-## Naming
+---
 
-```
-dashboard/UMDAC_Dashboard_v1.pbix
-dashboard/UMDAC_Dashboard_v1.pdf
-dashboard/screenshots/A_overview.png
-deck/UMDAC_Deck_v1.pptx
-deck/isomorphx_slides.pdf
-deck/charts/D09_tail.png
-```
+## Quick Preview
+
+| 19-Slide Presentation Deck (Cover) | 8-Page Analytical Dashboard (`D1` Overview) |
+| :---: | :---: |
+| [![Slides Cover](./deck/preview/slide_p01.png)](./deck/Sigma_IsoMorph_X_Slides_FINAL.pdf) | [![Dashboard Overview](./dashboard/preview/dash_p01.png)](./dashboard/Sigma_IsoMorph_X_Dashboard_FINAL.pdf) |
+
+> **Synthetic Dataset Disclaimer:** All statistics describe the UMDAC Datathon 2026 synthetic dataset (10,000,000 fictitious payment records; 30 Apr to 31 Jul 2023 UTC; 2 partial boundary days) and do not represent empirical SWIFT network traffic.
